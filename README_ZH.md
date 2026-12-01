@@ -30,6 +30,8 @@
   <a href="README_ZH.md"><strong>简体中文</strong></a>
   &nbsp;|&nbsp;
   <a href="https://lxien.github.io/orbien/"><strong>文档</strong></a>
+  &nbsp;|&nbsp;
+  <a href="http://111.228.58.41:8020"><strong>演示</strong></a>
 </div>
 
 ![dashboard.png](doc/image/dashboard_ZH.png)
